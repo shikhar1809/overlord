@@ -119,3 +119,7 @@ files in [`references/`](references), then run `node install.mjs` again.
 
 The ambition guide in [`references/ambition.md`](references/ambition.md) builds on Felix
 Rieseberg's essay *How to be more ambitious: A tutorial for humans with models*.
+
+## License
+
+[MIT](LICENSE). Use it, change it and share it; keep the copyright notice.
