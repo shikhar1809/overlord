@@ -1,6 +1,4 @@
-<!-- Add the logo/banner here once generated (prompts in assets/IMAGE-PROMPTS.md):
 <p align="center"><img src="assets/banner.png" alt="Overlord" width="100%"></p>
--->
 
 # Overlord
 
@@ -12,9 +10,14 @@ The risk of vibe coding is ending up owning an app you can't explain, then makin
 blind. Overlord turns every coding turn into a short lesson about *your* project, so after each
 session you can explain what your app does and why, in your own words.
 
-<p align="center"><img src="assets/note-example.svg" alt="An example Vibe Learn note: the idea, what happened, an analogy with where it breaks, a watch-out, and one quiz question" width="640"></p>
+<p align="center"><img src="assets/social-preview.png" alt="Expanding brain meme: the AI wrote it, it works, I read the code, I can explain why" width="100%"></p>
 
 ## What you get
+
+<p align="center">
+  <img src="assets/quiz.png" alt="The Overlord holding a marked test paper: answer the quiz, mortal" width="300">
+  <img src="assets/decision.png" alt="The Overlord sweating over two buttons: SQLite or JSON file" width="300">
+</p>
 
 - **A Vibe Learn note after every coding turn.** It opens with the one idea worth remembering,
   then only the sections that matter this time: what happened, how it fits, an analogy (and where
@@ -32,8 +35,6 @@ session you can explain what your app does and why, in your own words.
   recap of each session.
 
 ## How it works
-
-<p align="center"><img src="assets/how-it-works.svg" alt="You type a message, the hook adds a reminder, Claude loads Overlord. Each coding turn: grade, decide, build, your turn, teach. Then the profile, project map and journal are saved." width="100%"></p>
 
 1. A small **hook** runs before every message you send. It reads your settings, saves setting
    commands like `learn lite`, and adds a one-line reminder for Claude.

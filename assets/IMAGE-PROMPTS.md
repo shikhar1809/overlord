@@ -1,48 +1,71 @@
 # Image prompts
 
-Generate these with any image model, save them in this folder under the file names below, then
-uncomment the banner line at the top of the README. The brand colour used in the diagrams is
-violet `#6D28D9`, with white and near-black `#1F2328`.
+The look: **a crude MS Paint meme.** A deliberately bad, wobbly mouse drawing with one cartoon
+skeleton-overlord face crudely pasted on top. The joke is the mismatch: scribbly low effort
+everywhere, and one smug, menacing skull that took way too much effort.
+
+The skull is our own mascot (bone white, glowing violet eyes, a smug grin, a tiny crooked crown
+made of keyboard keys), not a character from an existing anime, so the repo can't get a takedown.
+
+Save the images here under the file names below, then uncomment the banner line at the top of the
+README. Add any meme text yourself in Impact or Arial Black, white with a black outline: image
+models misspell words.
+
+**Paste this style line at the end of every prompt:**
+> Deliberately crude MS Paint meme drawing: shaky mouse-drawn black outlines, flat white fill, no
+> shading, scribbled squiggles, wrong proportions, plain white background. The only detailed part
+> is a cartoon skeleton skull face with glowing violet eyes, a smug evil grin and a tiny crooked
+> crown made of keyboard keys, pasted on crudely with a jagged cut-out edge and a slightly
+> mismatched size and angle, like a 2010s internet meme. No text.
 
 ## 1. Logo — `assets/logo.png` (1024 × 1024)
 
-> A minimal flat vector logo for a developer tool called "Overlord". A friendly, watchful eye
-> merged with an open book: the upper eyelid is the curve of the book's open pages, and the pupil
-> is a small glowing code bracket "< >". Bold, simple geometric shapes, thick even strokes, deep
-> violet (#6D28D9) on a pure white background, one accent of soft lavender (#C4B5FD). No text,
-> no gradients, no shadows, centred with generous padding, readable at 32 pixels, in the style of
-> a modern open-source project icon.
-
-Variant for dark backgrounds: same prompt, but "white and lavender shapes on a deep violet
-(#2E1065) background".
+> A gigantic, lumpy, scribbled brain filling most of the square, drawn with wobbly squiggle
+> lines. At the bottom right, way too small for the brain, the smug skeleton skull face is pasted
+> on, with a tiny crude stick-figure shoulder and robe scribbled under it. [style line]
 
 ## 2. README banner — `assets/banner.png` (1280 × 400)
 
-> A wide, clean banner for an open-source developer tool. On the left, the bold wordmark
-> "OVERLORD" in a geometric sans-serif, near-black (#1F2328), with the tagline underneath in a
-> lighter weight: "Vibe code without losing the plot." On the right, a flat vector illustration:
-> a laptop showing a code editor, and floating beside it three small cards — a speech-bubble
-> card with a lightbulb, a quiz card with a checkmark, and a small map card with connected dots
-> — linked to the laptop by thin dotted lines. Palette: white background, violet (#6D28D9),
-> lavender (#C4B5FD), soft mint (#3FB68B) as the only accent. Lots of whitespace, flat
-> illustration, no gradients, no photorealism, no extra text.
+> Wide meme scene. Left: a badly drawn stick-figure programmer hunched over a rectangle laptop,
+> giant sweat drops flying off, three question marks above their head. Right: a towering,
+> lumpy, scribbled big brain with the smug skeleton skull face pasted at its base, one stick arm
+> pointing at a crooked whiteboard covered in scribbled boxes and arrows. Leave an empty white
+> strip across the top for a title. [style line]
 
-Image models often misspell words. If the wordmark comes out wrong, generate the illustration
-alone ("no text") and add the wordmark and tagline yourself in Figma, Canva or similar.
+Text to add on top: **OVERLORD** and *"vibe code without losing the plot"*.
 
 ## 3. Social preview — `assets/social-preview.png` (1280 × 640)
 
-Shown when the repo link is shared. Upload it in the repo's **Settings → General → Social preview**.
+Shown when the repo link is shared. Upload it in **Settings → General → Social preview**.
 
-> A 2:1 social card for an open-source tool called "Overlord". Deep violet (#2E1065) background
-> with a subtle dot grid. Centred: the logo mark (a watchful eye merged with an open book, a
-> code bracket for the pupil) in lavender and white, above the word "Overlord" in large white
-> geometric sans-serif, and below it, smaller: "Claude builds your project. You learn how it
-> works." Flat, minimal, high contrast, no photos, no extra text.
+> Four side-by-side panels in an "expanding brain" meme layout, crude MS Paint style. Panel 1: a
+> tiny, shrivelled scribbled brain. Panel 2: a normal scribbled brain. Panel 3: a big brain with
+> crude yellow scribble glow lines. Panel 4: an enormous, cosmic, violet-glowing scribbled brain
+> with the smug skeleton skull face pasted at the bottom, eyes blazing. Leave a white space under
+> each panel for a caption. [style line]
 
-## 4. Optional: a real demo GIF — `assets/demo.gif`
+Captions to add, left to right: *"the AI wrote it"* · *"it works"* · *"I read the code"* ·
+*"I can explain why"*
 
-Not an AI image: record your screen in Claude Code while asking for a small feature, so the
-GIF shows a real Vibe Learn note appearing. Keep it under 20 seconds and 5 MB. Then add
-`<img src="assets/demo.gif" alt="Overlord in action" width="100%">` under the first paragraph
-of the README.
+## 4. Quiz sticker — `assets/quiz.png` (800 × 800, optional)
+
+> A crude stick-figure body in a scribbled robe holding a crumpled test paper with a huge red
+> scribbled circle on it. The smug skeleton skull face is pasted on top, wearing tiny MS Paint
+> reading glasses drawn over it in shaky black lines, one violet eye squinting. [style line]
+
+Text to add: *"answer the quiz, mortal"*
+
+## 5. Decision sticker — `assets/decision.png` (800 × 800, optional)
+
+> A stick figure in a scribbled robe sweating heavily over two big crude red buttons on a
+> wobbly control panel, one bony stick hand hovering between them. The skeleton skull face is
+> pasted on top with a nervous version of its evil grin, crown sliding off. [style line]
+
+Text to add on the buttons: *"SQLite"* and *"JSON file"*.
+
+## 6. Optional: a real demo GIF — `assets/demo.gif`
+
+Not an AI image: record your screen in Claude Code while asking for a small feature, so the GIF
+shows a real Vibe Learn note appearing. Keep it under 20 seconds and 5 MB, then add
+`<img src="assets/demo.gif" alt="Overlord in action" width="100%">` under the first paragraph of
+the README.
