@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>To-do demo</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 420px; margin: 48px auto; padding: 0 16px; color: #1f2328; }
+    h1 { font-size: 22px; }
+    form { display: flex; gap: 8px; }
+    input { flex: 1; padding: 8px 10px; border: 1px solid #c8ccd1; border-radius: 6px; font: inherit; }
+    button { padding: 8px 14px; border: 0; border-radius: 6px; background: #1f6feb; color: white; font: inherit; cursor: pointer; }
+    ul { padding-left: 20px; }
+    #error { color: #cf222e; min-height: 1.5em; }
+  </style>
+</head>
+<body>
+  <h1>My to-dos</h1>
+  <form id="add">
+    <input id="title" placeholder="What needs doing?" autocomplete="off">
+    <button>Add</button>
+  </form>
+  <p id="error"></p>
+  <ul id="list"></ul>
+
+  <script>
+    const list = document.getElementById("list");
+    const error = document.getElementById("error");
+
+    // Ask the server for every to-do, then draw them on the page.
+    async function load() {
+      const res = await fetch("/todos");
+      const todos = await res.json();
+      list.innerHTML = "";
+      for (const t of todos) {
+        const li = document.createElement("li");
+        li.textContent = t.title;   // textContent, not innerHTML: a title can't inject code
+        list.append(li);
+      }
+    }
+
+    // When the form is submitted, send the new to-do to the server.
+    document.getElementById("add").addEventListener("submit", async (e) => {
+      e.preventDefault();             // stop the browser reloading the page
+      const input = document.getElementById("title");
+      const res = await fetch("/todos", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ title: input.value }),
+      });
+      const data = await res.json();
+      error.textContent = res.ok ? "" : data.error;
+      if (res.ok) { input.value = ""; load(); }
+    });
+
+    load();
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+  <rect x="0" y="0" width="640" height="520" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <path d="M0 16 a16 16 0 0 1 16 -16 h608 a16 16 0 0 1 16 16 v40 h-640 z" fill="#6d28d9"/>
+  <text x="28" y="36" font-size="18" font-weight="700" fill="#ffffff">Vibe Learn</text>
+  <text x="612" y="36" text-anchor="end" font-size="13" fill="#ede9fe">todo-demo · after adding JSON storage</text>
+
+  <g fill="#1f2328">
+    <text x="28" y="88"><tspan font-weight="700">The idea: </tspan>Your list now lives in <tspan font-family="Consolas, Menlo, monospace" fill="#6d28d9">todos.json</tspan>, so a restart no longer wipes it.</text>
+    <text x="28" y="110" fill="#1f2328">The server reads that file once, when it starts.</text>
+
+    <text x="28" y="148"><tspan font-weight="700">What happened: </tspan><tspan font-family="Consolas, Menlo, monospace" fill="#6d28d9">server.mjs</tspan> loads the file at startup and rewrites it after every</text>
+    <text x="28" y="170">new to-do. "Buy milk" and "Call mum" were still there after a restart.</text>
+
+    <text x="28" y="208"><tspan font-weight="700">Analogy: </tspan>The server used to keep your list in its head, so a restart was a nap</text>
+    <text x="28" y="230">that wiped it. Now it writes each item in a notebook and reads it on waking.</text>
+    <text x="28" y="254" fill="#57606a"><tspan font-weight="700">Breaks: </tspan>a person adds one line; this server rewrites the whole notebook.</text>
+
+    <text x="28" y="292"><tspan font-weight="700">Watch out: </tspan>a damaged file stops the server (<tspan font-family="Consolas, Menlo, monospace" fill="#6d28d9">server.mjs:17</tspan>),</text>
+    <text x="28" y="314">so your list can't be overwritten by an empty one.</text>
+  </g>
+
+  <rect x="20" y="340" width="600" height="98" rx="10" fill="#f3efff" stroke="#c4b5fd"/>
+  <text x="40" y="370" font-weight="700" fill="#6d28d9">Quiz <tspan font-weight="400" fill="#57606a">(answer, or type skip)</tspan></text>
+  <text x="40" y="398" fill="#1f2328">1. You add a Delete button for "Call mum". Besides removing it from the list in</text>
+  <text x="40" y="420" fill="#1f2328">    memory, what else must the delete route do?</text>
+
+  <text x="28" y="480" font-size="13" font-style="italic" fill="#57606a">skip · I know &lt;topic&gt; · learn lite / deep / off · drive 1-3 · explain &lt;thing&gt; · journal</text>
+</svg>

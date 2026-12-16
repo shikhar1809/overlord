@@ -1,0 +1,6 @@
+test-runs/
+.claude/
+node_modules/
+*.bak-overlord
+.DS_Store
+Thumbs.db
